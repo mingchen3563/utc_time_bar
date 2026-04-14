@@ -21,6 +21,19 @@ A lightweight macOS menu bar application that displays UTC time (or any selected
 
 ## Installation
 
+### Download
+
+1. Go to [Releases](https://github.com/mingchen3563/utc_time_bar/releases)
+2. Download the latest `UTCTimeBar-x.x.dmg`
+3. Open the DMG and drag `UTCTimeBar.app` to `Applications`
+4. Since this app is not notarized, macOS will block it on first launch. To open it:
+   - Right-click (or Control-click) on `UTCTimeBar.app`
+   - Select **Open** from the context menu
+   - Click **Open** in the dialog that appears
+   - You only need to do this once
+
+### Build from Source
+
 1. Open `UTCTimeBar.xcodeproj` in Xcode
 2. Select your development team in Signing & Capabilities
 3. Build and run (⌘R)
@@ -37,17 +50,16 @@ A lightweight macOS menu bar application that displays UTC time (or any selected
 ## Building from Source
 
 ```bash
-# Clone the repository
-cd UTCTimeBar
-
-# Open in Xcode
-open UTCTimeBar.xcodeproj
+git clone https://github.com/mingchen3563/utc_time_bar.git
+cd utc_time_bar
 ```
 
-Then build using Xcode (⌘B) or from command line:
+**Using Xcode:**
+Open `UTCTimeBar.xcodeproj` and build (⌘B).
 
+**Using the build script (produces DMG):**
 ```bash
-xcodebuild -project UTCTimeBar.xcodeproj -scheme UTCTimeBar -configuration Release build
+./scripts/build-release.sh
 ```
 
 ## License
